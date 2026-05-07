@@ -1,0 +1,4 @@
+version: 1
+display_name: Shared Component
+short_description: Add or update reusable components in src/components with Storybook coverage.
+default_prompt: Create or update a reusable shared component for this project and keep Storybook in sync.

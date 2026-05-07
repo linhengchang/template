@@ -1,0 +1,4 @@
+version: 1
+display_name: Page With Layout
+short_description: Add a new business page inside the default AppLayout route tree.
+default_prompt: Create or update a page that should render inside the default app layout and wire its route.

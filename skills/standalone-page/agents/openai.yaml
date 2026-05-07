@@ -1,0 +1,4 @@
+version: 1
+display_name: Standalone Page
+short_description: Add a new top-level page outside the default AppLayout.
+default_prompt: Create or update a standalone page that should not use the default app layout and wire its route.
